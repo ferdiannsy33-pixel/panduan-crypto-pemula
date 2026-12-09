@@ -2,44 +2,44 @@
 
 ## Singkatnya
 
-Crypto itu aset digital yang jalannya di atas blockchain. Blockchain itu catatan transaksi yang disimpan bareng bareng di banyak komputer, bukan di satu server perusahaan. Sekali transaksi tercatat, susah diubah.
+Crypto adalah aset digital yang berjalan di atas blockchain. Blockchain adalah catatan transaksi yang disimpan bersama-sama di banyak komputer, bukan pada satu server perusahaan. Setelah sebuah transaksi tercatat, catatan tersebut sulit diubah.
 
-Bitcoin (BTC) itu crypto pertama dan paling besar berdasarkan market cap. Ethereum (ETH) itu crypto kedua terbesar, dan di atas Ethereum banyak aplikasi lain yang jalan, termasuk token token baru.
+Bitcoin (BTC) adalah crypto pertama dan yang terbesar berdasarkan market cap. Ethereum (ETH) adalah crypto terbesar kedua, dan di atas Ethereum berjalan banyak aplikasi lain, termasuk berbagai token baru.
 
-## Coin dan token, bedanya apa
+## Coin dan token, apa bedanya
 
-Coin itu aset asli dari blockchainnya sendiri. Contoh: BTC di jaringan Bitcoin, ETH di jaringan Ethereum, SOL di jaringan Solana, BNB di jaringan BNB Chain.
+Coin adalah aset asli dari blockchain itu sendiri. Contoh: BTC di jaringan Bitcoin, ETH di jaringan Ethereum, SOL di jaringan Solana, BNB di jaringan BNB Chain.
 
-Token itu aset yang dibuat di atas blockchain yang sudah ada. Contoh: banyak token yang jalan di Ethereum tapi bukan ETH. Kalau lu liat ada token baru, cek dulu dia jalan di jaringan apa, karena jaringan menentukan wallet, fee, dan cara verifikasinya.
+Token adalah aset yang dibuat di atas blockchain yang sudah ada. Contoh: banyak token berjalan di Ethereum tetapi bukan ETH. Jika Anda menemukan token baru, periksa terlebih dahulu token tersebut berjalan di jaringan apa, karena jaringan menentukan wallet, fee, dan cara verifikasinya.
 
 ## Wallet
 
-Wallet itu tempat lu nyimpen crypto. Isinya bukan koin fisik, tapi kunci yang buktiin lu pemilik aset di alamat itu.
+Wallet adalah tempat Anda menyimpan crypto. Isinya bukan koin fisik, melainkan kunci yang membuktikan bahwa Anda adalah pemilik aset pada alamat tersebut.
 
-- Public address: alamat wallet lu, ini boleh dibagi ke orang lain buat nerima kiriman. Mirip nomor rekening.
-- Private key: kunci buat ngeluarin aset dari wallet. Jangan pernah dibagi ke siapa pun.
-- Seed phrase: 12 atau 24 kata buat pulihin wallet. Ini sama pentingnya kayak private key. Simpan di kertas, offline, jangan difoto dan jangan dikirim lewat chat.
+- Public address: alamat wallet Anda. Alamat ini boleh dibagikan kepada orang lain untuk menerima kiriman. Fungsinya mirip nomor rekening.
+- Private key: kunci untuk mengeluarkan aset dari wallet. Jangan pernah dibagikan kepada siapa pun.
+- Seed phrase: 12 atau 24 kata untuk memulihkan wallet. Seed phrase sama pentingnya dengan private key. Simpan pada kertas, secara offline, jangan difoto dan jangan dikirim melalui chat.
 
-Kalau private key atau seed phrase lu bocor, aset lu bisa diambil orang dan tidak bisa dibalikin. Tidak ada customer service yang bisa bantuin. Aturan lengkapnya ada di [04 Keamanan](04-keamanan.md).
+Jika private key atau seed phrase Anda bocor, aset Anda dapat diambil orang lain dan tidak dapat dikembalikan. Tidak ada layanan pelanggan yang dapat membantu. Aturan lengkapnya ada di [04 Keamanan](04-keamanan.md).
 
 ## Mainnet dan testnet
 
-Mainnet itu jaringan asli, asetnya beneran ada harganya. Testnet itu jaringan buat coba coba, asetnya tidak ada harganya dan biasanya didapat gratis dari faucet.
+Mainnet adalah jaringan asli, asetnya benar-benar memiliki harga. Testnet adalah jaringan untuk mencoba-coba, asetnya tidak memiliki harga dan biasanya diperoleh secara gratis dari faucet.
 
-Orang ikut testnet buat dua alasan: belajar cara pakai aplikasi crypto tanpa risiko duit beneran, dan karena beberapa proyek bagi bagi token asli ke pengguna testnetnya. Tapi ingat, tidak semua testnet ujungnya bagi bagi. Yang janji pasti dapat itu bohong. Daftar testnet yang gua kerjain ada di [02 Testnet dan airdrop](02-testnet-dan-airdrop.md).
+Orang mengikuti testnet karena dua alasan: mempelajari cara menggunakan aplikasi crypto tanpa mempertaruhkan uang sungguhan, dan karena beberapa proyek membagikan token asli kepada pengguna testnetnya. Namun perlu diingat, tidak semua testnet berujung pada pembagian token. Klaim yang menjanjikan hasil yang pasti tidak dapat dipercaya.
 
 ## Gas fee
 
-Tiap transaksi di blockchain kena biaya, namanya gas fee. Besarnya tergantung jaringan dan seberapa penuh jaringan itu. Di testnet gas feenya pakai token testnet yang gratis, jadi tidak keluar duit.
+Setiap transaksi di blockchain dikenakan biaya, yang disebut gas fee. Besarannya tergantung pada jaringan dan seberapa padat jaringan tersebut. Di testnet, gas fee dibayar dengan token testnet yang gratis, sehingga tidak mengeluarkan uang.
 
-## Kenapa harga crypto naik turun tajam
+## Mengapa harga crypto naik turun secara tajam
 
-Karena pasarnya masih kecil dibanding pasar saham, dan harganya digerakin sentimen, berita, dan likuiditas. Likuiditas itu seberapa gampang suatu aset dibeli atau dijual tanpa bikin harganya bergerak jauh. Koin yang likuiditasnya tipis bisa bergerak besar cuma karena ada sedikit transaksi.
+Karena pasarnya masih kecil dibandingkan pasar saham, dan harganya digerakkan oleh sentimen, berita, dan likuiditas. Likuiditas adalah seberapa mudah suatu aset dibeli atau dijual tanpa membuat harganya bergerak jauh. Koin yang likuiditasnya tipis dapat bergerak besar hanya karena ada sedikit transaksi.
 
-Berita besar bisa bikin harga gerak dalam hitungan menit. Makanya sebelum beli, baca dulu beritanya dan paham dulu apa yang lu beli. Cara baca market ada di [03 Cara baca market](03-baca-market.md).
+Berita besar dapat membuat harga bergerak dalam hitungan menit. Oleh karena itu, sebelum membeli, bacalah beritanya terlebih dahulu dan pahami apa yang Anda beli. Cara membaca market ada di [03 Cara baca market](03-baca-market.md).
 
 ## Rangkuman
 
-Crypto itu aset digital di atas blockchain. Coin itu aset asli jaringannya, token itu aset yang dibuat di atas jaringan orang lain. Wallet nyimpen kunci, bukan koin, dan kunci itu tidak boleh bocor. Mainnet itu asli dan berisiko, testnet itu tempat belajar yang gratis. Harga bergerak tajam karena pasarnya kecil dan sensitif sama berita serta likuiditas.
+Crypto adalah aset digital di atas blockchain. Coin adalah aset asli jaringannya, sedangkan token adalah aset yang dibuat di atas jaringan lain. Wallet menyimpan kunci, bukan koin, dan kunci tersebut tidak boleh bocor. Mainnet adalah jaringan asli yang berisiko, sedangkan testnet adalah tempat belajar yang gratis. Harga bergerak tajam karena pasarnya kecil dan sensitif terhadap berita serta likuiditas.
 
-[Balik ke daftar isi](README.md)
+[Kembali ke daftar isi](README.md)

@@ -1,44 +1,44 @@
 # 06 Mulai dari Nol
 
-## Langkah 1: Pahami dasarnya dulu
+## Langkah 1: Pahami dasarnya terlebih dahulu
 
-Baca [01 Apa itu crypto](01-apa-itu-crypto.md) dan [05 Istilah penting](05-istilah-penting.md). Lu tidak perlu hafal semuanya, cukup paham bedanya wallet dan exchange, bedanya mainnet dan testnet, dan kenapa seed phrase tidak boleh dibagikan. Kalau ada istilah yang belum ngerti, balik ke glosarium.
+Baca [01 Apa itu crypto](01-apa-itu-crypto.md) dan [05 Istilah penting](05-istilah-penting.md). Anda tidak perlu menghafal semuanya, cukup pahami perbedaan wallet dan exchange, perbedaan mainnet dan testnet, serta alasan seed phrase tidak boleh dibagikan. Jika ada istilah yang belum dipahami, kembali ke glosarium.
 
-## Langkah 2: Bikin satu wallet dan amankan kuncinya
+## Langkah 2: Buat satu wallet dan amankan kuncinya
 
-Bikin satu wallet saja. Saat wallet dibuat, lu akan dikasih seed phrase. Tulis seed itu di kertas, simpan di tempat aman, dan jangan simpan salinannya di HP atau cloud.
+Buatlah satu wallet saja. Saat wallet dibuat, Anda akan menerima seed phrase. Tulis seed tersebut pada kertas, simpan di tempat yang aman, dan jangan menyimpan salinannya di HP atau cloud.
 
-Ini langkah yang paling penting di seluruh panduan. Wallet bisa dibuat ulang, seed yang hilang atau bocor tidak bisa dibenerin.
+Langkah ini adalah langkah yang paling penting dalam seluruh panduan. Wallet dapat dibuat ulang, sedangkan seed yang hilang atau bocor tidak dapat diperbaiki.
 
 ## Langkah 3: Mulai dari testnet gratis
 
-Jangan langsung beli. Mulai dari yang gratis dan tidak ada risikonya:
+Jangan langsung membeli. Mulailah dari yang gratis dan tidak berisiko:
 
-1. DI di https://di.xyz: check-in harian di BNB Chain, 30 kali kumulatif buat bukti whitelist Genesis NFT. Detailnya di [02 Testnet dan airdrop](02-testnet-dan-airdrop.md).
-2. Firo di https://quests.firo.org: check-in harian, kuis, dan word of the day buat kumpulin poin.
+1. Pilih satu atau dua proyek testnet yang memiliki dokumentasi resmi, lalu ikuti check-in harian atau quest yang tersedia.
+2. Pelajari cara mengirim transaksi dan membaca explorer selagi mengerjakan testnet tersebut.
 
-Dua ini cukup buat minggu pertama. Tujuannya bukan langsung dapat hadiah, tapi biar lu ngerti rasanya kirim transaksi, baca explorer, dan jaga konsistensi harian.
+Dua langkah ini cukup untuk minggu pertama. Tujuannya bukan langsung memperoleh hadiah, melainkan agar Anda memahami rasanya mengirim transaksi, membaca explorer, dan menjaga konsistensi harian.
 
-## Langkah 4: Pantau market tiap hari
+## Langkah 4: Pantau market setiap hari
 
-Buka repo crypto-market-news tiap pagi: https://ferdiannsy33-pixel.github.io/crypto-market-news/. Lihat harga 7 koin, Fear and Greed Index, dan 5 berita terbaru. Lama lama lu akan kebiasa bedain mana berita yang beneran ngaruh ke market dan mana yang cuma rame sesaat. Cara bacanya ada di [03 Cara baca market](03-baca-market.md).
+Buka repo crypto-market-news setiap pagi: https://ferdiannsy33-pixel.github.io/crypto-market-news/. Perhatikan harga 7 koin, Fear and Greed Index, dan 5 berita terbaru. Seiring waktu, Anda akan terbiasa membedakan berita yang benar-benar berpengaruh terhadap market dan berita yang hanya ramai sesaat. Cara membacanya ada di [03 Cara baca market](03-baca-market.md).
 
-## Langkah 5: Catat apa yang lu kerjain
+## Langkah 5: Catat apa yang Anda kerjakan
 
-Catat di notes HP: testnet apa yang lu ikutin, tanggal mulai, progres harian, dan link resminya. Testnet itu maraton mingguan, dan catatan bikin lu tidak lupa sudah sampai mana. Gua sendiri nyatet semua progres harian, karena tanpa catatan gampang kelewat atau ngulang kerjaan yang sama.
+Catat pada notes HP: testnet apa yang Anda ikuti, tanggal mulai, progres harian, dan link resminya. Testnet adalah maraton mingguan, dan catatan membuat Anda tidak lupa sudah sampai di mana. Tanpa catatan, pekerjaan yang sama mudah terlewat atau terulang.
 
-## Langkah 6: Gabung komunitas buat belajar
+## Langkah 6: Gabung komunitas untuk belajar
 
-Crypto lebih gampang dipelajari bareng orang lain. Gabung komunitas yang anggotanya beneran diskusi dan saling bantu, bukan yang isinya cuma pamer profit atau sebar link referral. Gua admin komunitas Web3 di WhatsApp (642 member, 6 grup), dan dari pengalaman, yang paling cepat berkembang itu yang aktif nanya dan aktif nyoba, bukan yang cuma baca.
+Crypto lebih mudah dipelajari bersama orang lain. Gabunglah komunitas yang anggotanya benar-benar berdiskusi dan saling membantu, bukan yang isinya hanya memamerkan profit atau menyebarkan link referral. Saya adalah admin komunitas Web3 di WhatsApp (642 anggota, 6 grup). Berdasarkan pengalaman, anggota yang paling cepat berkembang adalah yang aktif bertanya dan aktif mencoba, bukan yang hanya membaca.
 
-## Langkah 7: Jangan FOMO dan jangan utang
+## Langkah 7: Jangan FOMO dan jangan berutang
 
-FOMO itu takut ketinggalan, dan itu penyebab paling umum orang beli di harga puncak. Kalau ada koin yang sudah naik jauh dan lu baru dengar hari ini, itu bukan kesempatan, itu sudah telat. Tidak ada keharusan ikut semua yang rame.
+FOMO adalah rasa takut tertinggal, dan hal tersebut adalah penyebab paling umum orang membeli di harga puncak. Jika ada koin yang sudah naik jauh dan Anda baru mendengarnya hari ini, itu bukan kesempatan, itu sudah terlambat. Tidak ada keharusan untuk mengikuti semua hal yang sedang ramai.
 
-Jangan pernah pakai uang pinjaman atau uang kebutuhan hidup buat beli crypto. Harga bisa turun puluhan persen dalam sehari, dan tidak ada yang bisa nebak kapan dia naik lagi.
+Jangan pernah menggunakan uang pinjaman atau uang kebutuhan hidup untuk membeli crypto. Harga dapat turun puluhan persen dalam sehari, dan tidak ada yang dapat menebak kapan harga tersebut naik kembali.
 
 ## Rangkuman
 
-Urutannya: paham dasar, amankan wallet, coba testnet gratis, pantau market, catat progres, belajar bareng komunitas, dan jaga emosi. Tidak ada jalan pintas. Yang konsisten tiap hari lebih jauh jalannya daripada yang ngebut seminggu lalu berhenti.
+Urutannya: pahami dasarnya, amankan wallet, coba testnet gratis, pantau market, catat progres, belajar bersama komunitas, dan jaga emosi. Tidak ada jalan pintas. Konsistensi setiap hari membawa Anda lebih jauh daripada semangat seminggu yang kemudian berhenti.
 
-[Balik ke daftar isi](README.md)
+[Kembali ke daftar isi](README.md)
