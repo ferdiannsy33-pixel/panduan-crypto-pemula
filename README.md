@@ -15,6 +15,7 @@ Saya Ferdiannsy, telah berkecimpung di dunia crypto selama lebih dari tiga tahun
 | [04 Keamanan](04-keamanan.md) | Seed phrase, verifikasi kontrak, approve transaksi, daftar periksa sebelum mengeklik |
 | [05 Istilah penting](05-istilah-penting.md) | Glosarium alfabetis istilah yang dipakai di panduan ini |
 | [06 Mulai dari nol](06-mulai-dari-nol.md) | 7 langkah pertama untuk pemula, dari membuat wallet sampai menjaga emosi |
+| [07 DeFi dasar](07-defi-dasar.md) | Bridge jaringan, swap di DEX, add LP, staking dan farming, daftar periksa keamanan |
 
 ## Cara pakai repo ini
 
