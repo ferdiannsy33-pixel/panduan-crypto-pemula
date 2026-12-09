@@ -18,6 +18,28 @@ Alasan umum orang memakai bridge:
 - Aplikasi yang ingin Anda pakai hanya berjalan di jaringan lain.
 - Biaya transaksi di jaringan tujuan lebih murah daripada di jaringan asal.
 
+### Bridge dan swap: dua hal yang berbeda
+
+Bridge dan swap sering dikira sama karena keduanya sama sama menukar token. Padahal keduanya bekerja dengan cara yang berbeda.
+
+| | Swap | Bridge |
+|---|---|---|
+| Yang berubah | Jenis token, misalnya ETH menjadi USDC | Jaringan tempat aset berada, misalnya dari Ethereum ke Solana |
+| Jaringan | Tetap satu jaringan yang sama | Pindah dari satu jaringan ke jaringan lain |
+| Hasil akhir | Anda memegang token yang berbeda | Anda memegang aset yang sama atau token perwakilannya, di jaringan lain |
+
+Dua hal ini perlu diingat. Swap tidak memindahkan aset antar jaringan. Bridge tidak menukar jenis aset. Jika Anda memakai swap, token Anda tetap berada di jaringan yang sama. Jika Anda memakai bridge, aset yang sampai di jaringan tujuan adalah aset yang sama atau token perwakilannya, bukan aset jenis lain.
+
+### Penjelasan dengan bahasa sederhana
+
+Bayangkan ada dua pulau yang terpisah oleh laut. Pulau pertama adalah jaringan Ethereum. Pulau kedua adalah jaringan Solana.
+
+Swap itu seperti tukar barang di pasar dalam satu pulau. Anda membawa ETH ke pasar di Pulau Ethereum, lalu menukarnya dengan USDC. Anda tetap berada di Pulau Ethereum. Barang Anda berubah, tetapi pulau Anda tidak berubah.
+
+Bridge itu seperti jembatan yang menghubungkan dua pulau. Anda membawa ETH Anda melewati jembatan dari Pulau Ethereum ke Pulau Solana. Barang Anda tetap ETH, tetapi pulau Anda sudah berubah. Sekarang Anda dapat memakai ETH tersebut di Pulau Solana.
+
+Jadi, jika jenis barangnya berubah tetapi tempatnya tetap, itu swap. Jika tempatnya berubah tetapi barangnya tetap, itu bridge.
+
 ### Cara kerja umum
 
 Ada tiga cara kerja yang umum dipakai bridge:
@@ -27,6 +49,24 @@ Ada tiga cara kerja yang umum dipakai bridge:
 3. Jaringan likuiditas. Bridge memakai kumpulan dana yang sudah tersedia di kedua jaringan. Anda mengirim aset di jaringan asal, lalu menerima aset yang setara dari dana bridge di jaringan tujuan, tanpa menunggu proses pencetakan token.
 
 Ketiga cara tersebut memiliki risiko yang berbeda, tetapi prinsipnya sama: Anda menitipkan aset pada smart contract bridge selama proses berlangsung.
+
+### Contoh konkret: ETH dari Ethereum ke Solana
+
+Berikut ini contoh langkah demi langkah memindahkan ETH dari jaringan Ethereum ke jaringan Solana.
+
+1. Anda mempunyai ETH di jaringan Ethereum dan ingin memakainya di aplikasi yang hanya berjalan di jaringan Solana.
+2. Anda membuka bridge dan memilih ETH di jaringan Ethereum sebagai asal, dan jaringan Solana sebagai tujuan.
+3. ETH Anda dikunci di smart contract bridge di jaringan Ethereum. Selama dikunci, ETH tersebut tidak dapat dipakai di tempat lain.
+4. Bridge mencetak wrapped ETH di jaringan Solana dengan jumlah yang sama. Wrapped ETH adalah token perwakilan dari ETH Anda.
+5. Wrapped ETH tersebut sekarang dapat Anda pakai di aplikasi Solana.
+6. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
+7. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
+
+### Apa itu wrapped token
+
+Wrapped token adalah token perwakilan yang dicetak oleh bridge sebagai bukti bahwa aset asli Anda sedang dikunci di jaringan asal. Nilainya mengikuti nilai aset aslinya. Wrapped ETH mengikuti harga ETH.
+
+Cara memahaminya sederhana. Wrapped token seperti struk penitipan. Anda menitipkan barang di satu tempat dan menerima struk sebagai bukti penitipan. Selama struk itu ada di tangan Anda, barang Anda tetap tersimpan dengan aman. Jika Anda mengembalikan struk tersebut, barang asli Anda dikembalikan kepada Anda. Begitu juga dengan wrapped token. Anda dapat memakai token perwakilan tersebut di jaringan tujuan, dan Anda dapat menukarkannya kembali dengan aset asli Anda kapan saja melalui bridge yang sama.
 
 ### Contoh yang dikenal luas
 
@@ -178,7 +218,7 @@ Aturan lengkap tentang keamanan wallet dan verifikasi kontrak ada di [04 Keamana
 
 ## Rangkuman
 
-DeFi memberi Anda akses langsung ke layanan keuangan melalui smart contract, tetapi setiap layanan membawa risikonya sendiri. Bridge memindahkan aset antar jaringan dan membutuhkan ketelitian dalam memilih jaringan serta memeriksa alamat kontrak. Swap di DEX membutuhkan pemahaman tentang approve, gas fee, slippage, dan price impact. Add LP memberi Anda bagian dari fee pertukaran, tetapi juga membawa risiko impermanent loss. Staking dan farming adalah langkah lanjutan yang menambah imbalan sekaligus menambah risiko. Pahami konsepnya terlebih dahulu, mulai dengan jumlah kecil, dan jangan pernah memakai uang yang tidak sanggup Anda kehilangan.
+DeFi memberi Anda akses langsung ke layanan keuangan melalui smart contract, tetapi setiap layanan membawa risikonya sendiri. Bridge memindahkan aset antar jaringan dan membutuhkan ketelitian dalam memilih jaringan serta memeriksa alamat kontrak. Bridge berbeda dengan swap: bridge memindahkan aset antar jaringan, sedangkan swap menukar satu token dengan token lain di dalam jaringan yang sama. Swap di DEX membutuhkan pemahaman tentang approve, gas fee, slippage, dan price impact. Add LP memberi Anda bagian dari fee pertukaran, tetapi juga membawa risiko impermanent loss. Staking dan farming adalah langkah lanjutan yang menambah imbalan sekaligus menambah risiko. Pahami konsepnya terlebih dahulu, mulai dengan jumlah kecil, dan jangan pernah memakai uang yang tidak sanggup Anda kehilangan.
 
 ## Sumber
 
