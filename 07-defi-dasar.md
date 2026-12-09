@@ -28,7 +28,7 @@ Bridge dan swap sering dikira sama karena keduanya sama sama menukar token. Pada
 | Jaringan | Tetap satu jaringan yang sama | Pindah dari satu jaringan ke jaringan lain |
 | Hasil akhir | Anda memegang token yang berbeda | Anda memegang aset yang sama atau token perwakilannya, di jaringan lain |
 
-Dua hal ini perlu diingat. Swap tidak memindahkan aset antar jaringan. Bridge tidak menukar jenis aset. Jika Anda memakai swap, token Anda tetap berada di jaringan yang sama. Jika Anda memakai bridge, aset yang sampai di jaringan tujuan adalah aset yang sama atau token perwakilannya, bukan aset jenis lain.
+Dua hal ini perlu diingat. Swap tidak memindahkan aset antar jaringan. Bridge tidak menukar jenis aset.
 
 ### Penjelasan dengan bahasa sederhana
 
@@ -40,15 +40,9 @@ Bridge itu seperti menitipkan barang lalu memakai struknya di pulau lain. Anda m
 
 Jadi, jika jenis barangnya berubah tetapi tempatnya tetap, itu swap. Jika tempatnya berubah tetapi barangnya tetap, itu bridge.
 
-### Cara kerja umum
+### Cara kerja, singkat saja
 
-Ada tiga cara kerja yang umum dipakai bridge:
-
-1. Lock dan mint. Aset Anda dikunci di smart contract jaringan asal, lalu token perwakilan dengan nilai yang sama dicetak di jaringan tujuan. Saat Anda kembali, token perwakilan dibakar dan aset asli Anda dibuka kembali.
-2. Burn dan mint. Token perwakilan di satu jaringan dibakar, lalu dicetak kembali di jaringan lain. Cara ini dipakai ketika token memang diterbitkan di beberapa jaringan sekaligus.
-3. Jaringan likuiditas. Bridge memakai kumpulan dana yang sudah tersedia di kedua jaringan. Anda mengirim aset di jaringan asal, lalu menerima aset yang setara dari dana bridge di jaringan tujuan, tanpa menunggu proses pencetakan token.
-
-Ketiga cara tersebut memiliki risiko yang berbeda, tetapi prinsipnya sama: Anda menitipkan aset pada smart contract bridge selama proses berlangsung.
+Cara kerja bridge yang paling umum adalah lock dan mint. Aset Anda dikunci di jaringan asal, lalu token perwakilan dicetak di jaringan tujuan. Saat kembali, token perwakilan dibakar dan aset asli dibuka kembali. Ada cara lain, tetapi prinsipnya sama: Anda menitipkan aset pada smart contract bridge selama proses berlangsung. Contoh bridge yang dikenal luas adalah jembatan resmi Arbitrum dan Polygon serta Wormhole. Contoh ini hanya ilustrasi, bukan rekomendasi.
 
 ### Contoh konkret: ETH dari Ethereum ke Solana
 
@@ -63,29 +57,16 @@ Berikut ini langkah demi langkahnya.
 5. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
 6. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
 
-### Apa itu wrapped token
-
-Wrapped token adalah token perwakilan yang dicetak oleh bridge sebagai bukti bahwa aset asli Anda sedang dikunci di jaringan asal. Nilainya mengikuti nilai aset aslinya. Wrapped ETH mengikuti harga ETH.
-
-Cara memahaminya sederhana. Wrapped token seperti struk penitipan. Anda menitipkan barang di satu tempat dan menerima struk sebagai bukti penitipan. Selama struk itu ada di tangan Anda, barang Anda tetap tersimpan dengan aman. Jika Anda mengembalikan struk tersebut, barang asli Anda dikembalikan kepada Anda. Begitu juga dengan wrapped token. Anda dapat memakai token perwakilan tersebut di jaringan tujuan, dan Anda dapat menukarkannya kembali dengan aset asli Anda kapan saja melalui bridge yang sama.
-
-### Contoh yang dikenal luas
-
-Beberapa contoh bridge yang dikenal luas adalah jembatan resmi yang disediakan oleh jaringan itu sendiri, misalnya jembatan resmi Arbitrum dan jembatan resmi Polygon, serta bridge lintas jaringan seperti Wormhole. Contoh ini hanya ilustrasi, bukan rekomendasi. Selalu periksa sendiri apakah bridge tersebut masih aktif, diaudit, dan sesuai dengan jaringan yang Anda tuju.
-
 ### Cara memakai bridge dengan aman
 
 1. Buka situs bridge dari tautan resmi proyek atau jaringan yang bersangkutan, bukan dari hasil pencarian atau tautan yang dikirim orang lain.
 2. Periksa jaringan asal dan jaringan tujuan sebelum menghubungkan wallet.
 3. Kirim dalam jumlah kecil terlebih dahulu untuk memastikan aset sampai.
-4. Periksa alamat kontrak token yang Anda terima di jaringan tujuan, dan bandingkan dengan alamat kontrak resmi.
-5. Simpan bukti transaksi, termasuk hash transaksi, sampai aset Anda dipastikan sampai.
 
 ### Risiko bridge
 
 - Risiko smart contract. Jika smart contract bridge memiliki celah, dana yang dikunci di dalamnya dapat dicuri. Bridge pernah menjadi target peretasan terbesar dalam sejarah crypto.
 - Jaringan yang salah. Jika Anda mengirim ke jaringan yang salah, aset dapat hilang dan tidak dapat dikembalikan.
-- Token tidak sampai. Keterlambatan atau kegagalan dapat terjadi jika jaringan tujuan padat atau jika bridge sedang mengalami gangguan. Jangan panik dan jangan mengirim ulang sebelum memeriksa status transaksi di block explorer.
 - Token perwakilan yang tidak setara. Token perwakilan yang diterbitkan oleh bridge yang tidak dikenal dapat kehilangan nilainya jika bridge tersebut bermasalah.
 
 ## Swap di DEX
