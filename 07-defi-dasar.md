@@ -57,6 +57,8 @@ Berikut ini langkah demi langkahnya.
 5. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
 6. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
 
+Catatan: cara di atas adalah alur bridge klasik seperti Wormhole. Kalau Anda memakai layanan seperti deBridge atau Mayan, Anda bisa langsung menerima SOL di Solana dalam satu proses, karena layanan itu menggabungkan bridge dan swap.
+
 ### Cara memakai bridge dengan aman
 
 1. Buka situs bridge dari tautan resmi proyek atau jaringan yang bersangkutan, bukan dari hasil pencarian atau tautan yang dikirim orang lain.
