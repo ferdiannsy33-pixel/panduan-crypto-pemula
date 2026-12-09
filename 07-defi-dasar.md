@@ -10,7 +10,7 @@ DeFi memang tidak membutuhkan perantara, tetapi bukan berarti tanpa risiko. Smar
 
 ### Mengapa aset perlu dipindah antar jaringan
 
-Setiap blockchain adalah jaringan yang terpisah. Token di jaringan Ethereum tidak dapat dipakai langsung di jaringan BNB Chain, begitu pula sebaliknya. Bridge jaringan adalah layanan yang memindahkan nilai aset dari satu jaringan ke jaringan lain.
+Setiap blockchain adalah jaringan yang terpisah. Token di jaringan Ethereum tidak dapat dipakai langsung di jaringan Solana, begitu pula sebaliknya. Bridge jaringan adalah layanan yang memindahkan nilai aset dari satu jaringan ke jaringan lain.
 
 Alasan umum orang memakai bridge:
 
@@ -24,7 +24,7 @@ Bridge dan swap sering dikira sama karena keduanya sama sama menukar token. Pada
 
 | | Swap | Bridge |
 |---|---|---|
-| Yang berubah | Jenis token, misalnya ETH menjadi LINK | Jaringan tempat aset berada, misalnya dari Ethereum ke Solana |
+| Yang berubah | Jenis token, misalnya ETH menjadi BNB | Jaringan tempat aset berada, misalnya dari Ethereum ke Solana |
 | Jaringan | Tetap satu jaringan yang sama | Pindah dari satu jaringan ke jaringan lain |
 | Hasil akhir | Anda memegang token yang berbeda | Anda memegang aset yang sama atau token perwakilannya, di jaringan lain |
 
@@ -34,7 +34,7 @@ Dua hal ini perlu diingat. Swap tidak memindahkan aset antar jaringan. Bridge ti
 
 Bayangkan ada dua pulau yang terpisah oleh laut. Pulau pertama adalah jaringan Ethereum. Pulau kedua adalah jaringan Solana.
 
-Swap itu seperti tukar barang di pasar dalam satu pulau. Anda membawa ETH ke pasar di Pulau Ethereum, lalu menukarnya dengan LINK. Anda tetap berada di Pulau Ethereum. Barang Anda berubah, tetapi pulau Anda tidak berubah.
+Swap itu seperti tukar barang di pasar dalam satu pulau. Anda membawa ETH ke pasar di Pulau Ethereum, lalu menukarnya dengan BNB. Anda tetap berada di Pulau Ethereum. Barang Anda berubah, tetapi pulau Anda tidak berubah.
 
 Bridge itu seperti menitipkan barang lalu memakai struknya di pulau lain. Anda menitipkan ETH Anda di Pulau Ethereum. ETH tersebut tidak ikut menyeberang, ia tetap tersimpan di sana. Yang Anda terima di Pulau Solana adalah struk penitipannya, yaitu wrapped ETH, yang nilainya sama dengan ETH Anda. Struk inilah yang dapat Anda pakai di Pulau Solana.
 
@@ -42,11 +42,11 @@ Jadi, jika jenis barangnya berubah tetapi tempatnya tetap, itu swap. Jika tempat
 
 ### Cara kerja, singkat saja
 
-Cara kerja bridge yang paling umum adalah lock dan mint. Aset Anda dikunci di jaringan asal, lalu token perwakilan dicetak di jaringan tujuan. Saat kembali, token perwakilan dibakar dan aset asli dibuka kembali. Ada cara lain, tetapi prinsipnya sama: Anda menitipkan aset pada smart contract bridge selama proses berlangsung. Contoh bridge yang dikenal luas adalah jembatan resmi Arbitrum dan Polygon serta Wormhole. Contoh ini hanya ilustrasi, bukan rekomendasi.
+Cara kerja bridge yang paling umum adalah lock dan mint. Aset Anda dikunci di jaringan asal, lalu token perwakilan dicetak di jaringan tujuan. Saat kembali, token perwakilan dibakar dan aset asli dibuka kembali. Ada cara lain, tetapi prinsipnya sama: Anda menitipkan aset pada smart contract bridge selama proses berlangsung. Contoh bridge yang dikenal luas adalah jembatan resmi Polygon serta Wormhole. Contoh ini hanya ilustrasi, bukan rekomendasi.
 
 ### Contoh konkret: ETH dari Ethereum ke Solana
 
-Contoh paling mudah: Anda mempunyai ETH di jaringan Ethereum, tetapi aplikasi yang ingin Anda pakai hanya berjalan di jaringan Solana. Di sini swap tidak bisa membantu. Swap hanya bekerja di dalam satu jaringan yang sama. Jika Anda menukar ETH lewat swap di Ethereum, Anda hanya menerima token lain yang tetap berada di Ethereum, misalnya LINK. ETH Anda tetap tidak bisa dipakai di Solana. Untuk memakainya di Solana, Anda harus memakai bridge.
+Contoh paling mudah: Anda mempunyai ETH di jaringan Ethereum, tetapi aplikasi yang ingin Anda pakai hanya berjalan di jaringan Solana. Di sini swap tidak bisa membantu. Swap hanya bekerja di dalam satu jaringan yang sama. Jika Anda menukar ETH lewat swap di Ethereum, Anda hanya menerima token lain yang tetap berada di Ethereum. ETH Anda tetap tidak bisa dipakai di Solana. Untuk memakainya di Solana, Anda harus memakai bridge.
 
 Berikut ini langkah demi langkahnya.
 
@@ -56,8 +56,6 @@ Berikut ini langkah demi langkahnya.
 4. Wrapped ETH tersebut sekarang dapat Anda pakai di aplikasi Solana.
 5. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
 6. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
-
-Contoh lain yang sama: Anda punya ETH di Ethereum dan ingin memakainya di Base, Arbitrum, atau BNB Chain. Caranya sama, pakai bridge. Di jaringan tujuan Anda menerima token perwakilan ETH. Kalau Anda mau token asli jaringan itu, misalnya BNB di BNB Chain, Anda tinggal swap di sana. Jadi proses ini sebenarnya gabungan bridge dan swap, bukan swap saja.
 
 ### Cara memakai bridge dengan aman
 
@@ -77,7 +75,7 @@ Contoh lain yang sama: Anda punya ETH di Ethereum dan ingin memakainya di Base, 
 
 DEX adalah Decentralized Exchange, yaitu tempat menukar token tanpa perantara, langsung melalui smart contract. Sebagian besar DEX memakai AMM, yaitu Automated Market Maker. Pada AMM, harga ditentukan oleh rumus yang membandingkan jumlah dua aset di dalam liquidity pool, bukan oleh buku order seperti di bursa terpusat.
 
-Contoh DEX yang dikenal luas adalah Uniswap di jaringan Ethereum dan PancakeSwap di jaringan BNB Chain. Contoh ini hanya ilustrasi, bukan rekomendasi.
+Contoh DEX yang dikenal luas adalah Uniswap di jaringan Ethereum dan PancakeSwap di jaringan BNB Chain. Contoh ini hanya ilustrasi, bukan rekomendasi. Contoh swap yang sering dipakai orang adalah menukar ETH menjadi BNB, atau menukar ETH menjadi token di jaringan Base dan Arbitrum lewat fitur swap di dompet atau bursa.
 
 ### Langkah swap yang benar
 
