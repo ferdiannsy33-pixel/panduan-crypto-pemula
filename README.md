@@ -4,7 +4,7 @@ Panduan crypto berbahasa Indonesia untuk pemula, disusun berdasarkan pengalaman 
 
 Terakhir diperbarui: 9 Desember 2026.
 
-Saya Ferdiansyah, telah berkecimpung di dunia crypto selama lebih dari tiga tahun dan merupakan admin komunitas Web3 di WhatsApp (642 anggota, 6 grup). Profil saya berfokus pada komunitas, ambassador, dan riset, bukan sebagai developer senior. Panduan ini ditulis dengan bahasa yang mudah dipahami, dan setiap penjelasan di dalamnya diupayakan agar dapat diverifikasi pada sumbernya.
+Saya Ferdiannsy, telah berkecimpung di dunia crypto selama lebih dari tiga tahun dan merupakan admin komunitas Web3 di WhatsApp (642 anggota, 6 grup). Profil saya berfokus pada komunitas, ambassador, dan riset, bukan sebagai developer senior. Panduan ini ditulis dengan bahasa yang mudah dipahami, dan setiap penjelasan di dalamnya diupayakan agar dapat diverifikasi pada sumbernya.
 
 ## Daftar isi
 
