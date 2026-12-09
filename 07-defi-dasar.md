@@ -36,7 +36,7 @@ Bayangkan ada dua pulau yang terpisah oleh laut. Pulau pertama adalah jaringan E
 
 Swap itu seperti tukar barang di pasar dalam satu pulau. Anda membawa ETH ke pasar di Pulau Ethereum, lalu menukarnya dengan USDC. Anda tetap berada di Pulau Ethereum. Barang Anda berubah, tetapi pulau Anda tidak berubah.
 
-Bridge itu seperti jembatan yang menghubungkan dua pulau. Anda membawa ETH Anda melewati jembatan dari Pulau Ethereum ke Pulau Solana. Barang Anda tetap ETH, tetapi pulau Anda sudah berubah. Sekarang Anda dapat memakai ETH tersebut di Pulau Solana.
+Bridge itu seperti menitipkan barang lalu memakai struknya di pulau lain. Anda menitipkan ETH Anda di Pulau Ethereum. ETH tersebut tidak ikut menyeberang, ia tetap tersimpan di sana. Yang Anda terima di Pulau Solana adalah struk penitipannya, yaitu wrapped ETH, yang nilainya sama dengan ETH Anda. Struk inilah yang dapat Anda pakai di Pulau Solana.
 
 Jadi, jika jenis barangnya berubah tetapi tempatnya tetap, itu swap. Jika tempatnya berubah tetapi barangnya tetap, itu bridge.
 
@@ -52,15 +52,16 @@ Ketiga cara tersebut memiliki risiko yang berbeda, tetapi prinsipnya sama: Anda 
 
 ### Contoh konkret: ETH dari Ethereum ke Solana
 
-Berikut ini contoh langkah demi langkah memindahkan ETH dari jaringan Ethereum ke jaringan Solana.
+Contoh paling mudah: Anda mempunyai ETH di jaringan Ethereum, tetapi aplikasi yang ingin Anda pakai hanya berjalan di jaringan Solana. Di sini swap tidak bisa membantu. Swap hanya bekerja di dalam satu jaringan yang sama. Jika Anda menukar ETH lewat swap di Ethereum, Anda hanya menerima token lain yang tetap berada di Ethereum, misalnya USDC. ETH Anda tetap tidak bisa dipakai di Solana. Untuk memakainya di Solana, Anda harus memakai bridge.
 
-1. Anda mempunyai ETH di jaringan Ethereum dan ingin memakainya di aplikasi yang hanya berjalan di jaringan Solana.
-2. Anda membuka bridge dan memilih ETH di jaringan Ethereum sebagai asal, dan jaringan Solana sebagai tujuan.
-3. ETH Anda dikunci di smart contract bridge di jaringan Ethereum. Selama dikunci, ETH tersebut tidak dapat dipakai di tempat lain.
-4. Bridge mencetak wrapped ETH di jaringan Solana dengan jumlah yang sama. Wrapped ETH adalah token perwakilan dari ETH Anda.
-5. Wrapped ETH tersebut sekarang dapat Anda pakai di aplikasi Solana.
-6. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
-7. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
+Berikut ini langkah demi langkahnya.
+
+1. Anda membuka bridge dan memilih ETH di jaringan Ethereum sebagai asal, dan jaringan Solana sebagai tujuan.
+2. ETH Anda dikunci di smart contract bridge di jaringan Ethereum. Selama dikunci, ETH tersebut tidak dapat dipakai di tempat lain.
+3. Bridge mencetak wrapped ETH di jaringan Solana dengan jumlah yang sama. Wrapped ETH adalah token perwakilan dari ETH Anda.
+4. Wrapped ETH tersebut sekarang dapat Anda pakai di aplikasi Solana.
+5. Jika Anda ingin SOL, Anda menukar wrapped ETH menjadi SOL lewat swap di jaringan Solana. Langkah ini adalah swap, bukan bridge, karena pertukaran terjadi di dalam satu jaringan yang sama.
+6. Jika Anda ingin kembali ke jaringan Ethereum, Anda mengirim wrapped ETH ke bridge. Bridge membakar wrapped ETH tersebut, lalu membuka ETH asli Anda di jaringan Ethereum.
 
 ### Apa itu wrapped token
 
